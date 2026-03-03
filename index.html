@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="inventario.js"></script>
+
+    <div id="mensajeEstado" class="mensaje" role="status" aria-live="polite"></div>
+
+    <main>
+        <h1>Inventario</h1>
+        
+        <form id="productoForm" class="formulario" onsubmit="agregarProductos(event)">
+            <div class="campo">
+                <label for="codigoInput">Código</label>
+                <input type="text" id="codigoInput" placeholder="Ej: 103" name="codigo" required>
+            </div>
+            
+            <div class="campo">
+                <label for="nombreInput">Nombre</label>
+                <input type="text" id="nombreInput" placeholder="Ej: Monitor" name="nombre" required>
+            </div>
+            
+            <div class="campo">
+                <label for="cantidadInput">Cantidad</label>
+                <input type="number" id="cantidadInput" placeholder="Ej: 10" name="cantidad" required>
+            </div>
+            
+            <div class="campo">
+                <label for="precioInput">Precio</label>
+                <input type="number" id="precioInput" placeholder="Ej: 150.00" name="precio" required>
+            </div>
+            
+            <div class="campo">
+                <label for="categoriaInput">Categoría</label>
+                <input type="text" id="categoriaInput" placeholder="Ej: Electrónica" name="categoria" required>
+            </div>
+            
+            <div class="campo">
+                <button type="submit">Agregar Producto</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
